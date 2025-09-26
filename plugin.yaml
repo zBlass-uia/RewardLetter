@@ -1,0 +1,6 @@
+name: RewardLetter
+main: RewardLetter\Main
+version: 1.0.0
+api: [2.0.0]
+author: tizzi32
+description: Concurso de palabras en el chat. El primero que escribe la palabra recibe una recompensa.
